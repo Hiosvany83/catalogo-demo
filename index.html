@@ -1,71 +1,470 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cafetería El Faro — Catálogo Digital (DEMO)</title>
-<meta name="description" content="Catálogo digital de ejemplo para cafeterías y paladares en Cuba: menú con precios, horarios y pedido por WhatsApp en un solo enlace. Así se ve el que tendría tu negocio.">
-<meta property="og:title" content="Cafetería El Faro — Catálogo Digital">
-<meta property="og:description" content="Menú con precios y pedido por WhatsApp en un solo enlace. Demo de ejemplo para negocios en Cuba.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo WhatsApp en USD — Cafetería El Faro, Hialeah (demo)</title>
+<meta name="description" content="Plantilla demo de catálogo digital para pedir por WhatsApp: café cubano $2.50, sándwich cubano $11.99 y más (precios demo en USD), con buscador y pedido preescrito por producto.">
+<meta name="theme-color" content="#171008">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Catálogo WhatsApp — Cafetería El Faro, Hialeah (demo)">
+<meta property="og:description" content="Productos con precios en USD y pedido por WhatsApp en un toque. Plantilla demo para cafeterías y tiendas.">
+<meta property="og:url" content="https://hiosvany83.github.io/catalogo-demo/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171008'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='32' font-weight='900' fill='%23e8b34b' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Cafetería El Faro (demo)","servesCuisine":"Cubana","address":{"@type":"PostalAddress","streetAddress":"Calle 308, Santa Fe","addressLocality":"Playa, La Habana","addressCountry":"CU"},"openingHours":"Mo-Su 07:00-21:00"}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Store",
+   "@id": "https://hiosvany83.github.io/catalogo-demo/#store",
+   "name": "Cafetería El Faro (demo)",
+   "description": "Plantilla demo de catálogo WhatsApp en USD para cafetería en Hialeah, Miami: productos con precios en texto, buscador y pedido por WhatsApp por producto. Datos de ejemplo.",
+   "url": "https://hiosvany83.github.io/catalogo-demo/",
+   "telephone": "+1-305-555-0123",
+   "priceRange": "$",
+   "currenciesAccepted": "USD",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hialeah",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "07:00",
+     "closes": "21:00"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Catálogo demo (precios de ejemplo en USD)",
+   "numberOfItems": 12,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Product",
+      "name": "Café cubano",
+      "description": "Espresso cubano, fuerte y recién hecho. 2 oz.",
+      "category": "Cafés y desayunos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "2.50",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Product",
+      "name": "Café con leche",
+      "description": "Grande, con leche evaporada y pan para mojar.",
+      "category": "Cafés y desayunos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "4.50",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Product",
+      "name": "Tostada cubana",
+      "description": "Pan cubano prensado con mantequilla.",
+      "category": "Cafés y desayunos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "4.00",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Product",
+      "name": "Desayuno completo",
+      "description": "Café con leche, tostada, huevos al gusto y fruta.",
+      "category": "Cafés y desayunos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "12.99",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Product",
+      "name": "Sándwich cubano",
+      "description": "Cerdo, jamón, queso suizo, pepinillos y mostaza, prensado.",
+      "category": "Sándwiches y platos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "11.99",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Product",
+      "name": "Pan con bistec",
+      "description": "Bistec de cerdo, cebolla y papas fritas en pan cubano.",
+      "category": "Sándwiches y platos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "13.99",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Product",
+      "name": "Croquetas (4)",
+      "description": "De jamón, con salsa de la casa.",
+      "category": "Sándwiches y platos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "5.99",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Product",
+      "name": "Pastelito de guayaba",
+      "description": "Hojaldre horneado del día.",
+      "category": "Sándwiches y platos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "2.75",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Product",
+      "name": "Jugo de naranja natural",
+      "description": "Recién exprimido, 16 oz.",
+      "category": "Jugos y refrescos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "5.50",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Product",
+      "name": "Batido de mamey",
+      "description": "Con leche, 16 oz.",
+      "category": "Jugos y refrescos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "6.99",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Product",
+      "name": "Refresco de lata",
+      "description": "Bien frío, sabores según disponibilidad.",
+      "category": "Jugos y refrescos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "2.00",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Product",
+      "name": "Agua mineral",
+      "description": "Botella 16 oz.",
+      "category": "Jugos y refrescos",
+      "offers": {
+       "@type": "Offer",
+       "priceCurrency": "USD",
+       "price": "1.50",
+       "availability": "https://schema.org/InStock"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cómo pido por WhatsApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Toca «Pedir por WhatsApp» en el producto que quieres. Se abre WhatsApp con el pedido ya escrito, con nombre y precio; lo envías y el negocio te confirma disponibilidad y tiempo de recogida."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Los precios son reales?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No: es un catálogo demo. Los precios en USD son de ejemplo para mostrar el formato y se sustituyen por la lista real de tu negocio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Sirve para una tienda, no solo cafetería?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. La misma plantilla sirve para tiendas, panaderías, restaurantes o cualquier negocio que venda por WhatsApp: cambian los productos, las fotos y los precios."
+     }
+    }
+   ]
+  }
+ ]
+}
 </script>
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; background:#faf6f0; color:#2b2118; }
-  .demo-bar { background:#111; color:#ffd34d; text-align:center; font-size:13px; padding:8px 12px; letter-spacing:.3px; }
-  header { background:linear-gradient(135deg,#7a3b12,#b45a1b); color:#fff; padding:34px 20px 26px; text-align:center; }
-  header .emoji { font-size:44px; }
-  header h1 { font-size:30px; margin:8px 0 4px; }
-  header p { opacity:.92; font-size:15px; }
-  .info { display:flex; justify-content:center; gap:18px; flex-wrap:wrap; margin-top:14px; font-size:14px; }
-  .info span { background:rgba(255,255,255,.16); padding:6px 12px; border-radius:999px; }
-  main { max-width:640px; margin:0 auto; padding:20px 16px 40px; }
-  h2 { font-size:20px; margin:26px 0 12px; border-left:5px solid #b45a1b; padding-left:10px; }
-  .item { display:flex; justify-content:space-between; align-items:baseline; background:#fff; border-radius:12px; padding:13px 16px; margin-bottom:9px; box-shadow:0 1px 4px rgba(0,0,0,.06); }
-  .item .name { font-weight:600; font-size:16px; }
-  .item .desc { font-size:13px; color:#7a6a58; margin-top:2px; }
-  .item .price { font-weight:700; color:#b45a1b; white-space:nowrap; margin-left:14px; }
-  .cta { display:block; text-align:center; background:#25d366; color:#fff; font-weight:700; font-size:18px; text-decoration:none; padding:16px; border-radius:14px; margin-top:30px; box-shadow:0 4px 14px rgba(37,211,102,.4); }
-  .note { text-align:center; color:#7a6a58; font-size:13px; margin-top:18px; line-height:1.5; }
-  footer { text-align:center; font-size:12px; color:#a08b74; padding:0 16px 28px; }
+:root{--bg:#171008;--card:#221809;--line:#3a2c14;--ink:#f7f0df;--muted:#c9b995;--gold:#e8b34b;--wa:#25d366;--wa-ink:#062b16}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--gold)} :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.demo-bar{background:var(--gold);color:#171205;text-align:center;font-weight:700;font-size:.86rem;padding:.55rem 1rem}
+.hero{text-align:center;padding:3.6rem 1.25rem 2.4rem;background:radial-gradient(ellipse at 50% -10%,#4a320e 0%,var(--bg) 62%)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;color:var(--gold);font-weight:700}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,7vw,3.4rem);line-height:1.08;margin:.6rem auto .7rem}
+.hero p.lead{color:var(--muted);max-width:54ch;margin:0 auto 1.2rem}
+.badges{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;list-style:none}
+.badges li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.35rem .85rem;font-size:.86rem}
+main{max-width:960px;margin:0 auto;padding:0 1.1rem 3.5rem}
+.searchbox{position:sticky;top:0;z-index:5;background:var(--bg);padding:.9rem 0 .7rem}
+.searchbox label{display:block;font-weight:700;margin-bottom:.4rem}
+.searchbox input{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.8rem 1.15rem}
+.searchbox input::placeholder{color:var(--muted)}
+#result-count{color:var(--muted);font-size:.88rem;margin-top:.45rem}
+.cat{margin-top:2.4rem} h2{font-family:Georgia,serif;font-size:1.5rem;margin-bottom:1rem}
+h2::after{content:"";display:block;width:52px;height:3px;background:var(--gold);margin-top:.45rem;border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.9rem}
+.product{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,border-color .25s ease}
+.product:hover{transform:translateY(-2px);border-color:var(--gold)}
+.product[hidden]{display:none}
+/* Marcador CSS en lugar de foto: en la version real va la foto del producto */
+.thumb{aspect-ratio:16/8;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#2e2008 0 16px,#3a2a0d 16px 32px)}
+.thumb span{font-family:Georgia,serif;font-size:2rem;font-weight:900;color:var(--gold);border:2px solid var(--gold);border-radius:50%;width:64px;height:64px;display:grid;place-items:center;background:rgba(23,16,8,.72)}
+.p-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.p-body h3{font-size:1.08rem} .p-body p{color:var(--muted);font-size:.92rem}
+.price{font-size:1.3rem;font-weight:900;color:var(--gold)!important;margin-top:auto}
+.price span{font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:999px;padding:.6rem 1.15rem;text-align:center}
+.btn-wa{background:var(--wa);color:var(--wa-ink)} .btn-wa:hover{filter:brightness(1.08)}
+#no-results{text-align:center;color:var(--muted);padding:2rem 1rem}
+.faq{margin-top:2.8rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;margin-bottom:.6rem}
+summary{font-weight:700;cursor:pointer} details p{color:var(--muted);margin-top:.5rem;font-size:.95rem}
+.cta{text-align:center;background:linear-gradient(160deg,#33230a,var(--card));border:1px solid var(--line);border-radius:20px;padding:2rem 1.2rem;margin-top:2.8rem}
+.cta p{color:var(--muted);max-width:52ch;margin:.6rem auto 1.2rem}
+footer{text-align:center;color:var(--muted);font-size:.86rem;padding:2rem 1rem 2.6rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important}
+}
 </style>
 </head>
 <body>
-<div class="demo-bar">📋 DEMO DE EJEMPLO — Así quedaría el catálogo digital de tu negocio: un solo enlace para WhatsApp, sin pagar hosting.</div>
-<header>
-  <div class="emoji">☕</div>
+<p class="demo-bar">DEMO DE EJEMPLO — Negocio, productos, precios y teléfono ficticios. Así quedaría el catálogo WhatsApp de tu negocio.</p>
+<header class="hero">
+  <p class="eyebrow">Catálogo digital · Hialeah, Miami</p>
   <h1>Cafetería El Faro</h1>
-  <p>Sabor de barrio, todos los días — Santa Fe, Playa</p>
-  <div class="info">
-    <span>🕖 7:00 a. m. – 9:00 p. m.</span>
-    <span>📍 Calle 308, Santa Fe</span>
-    <span>🛵 Domicilio en la zona</span>
-  </div>
+  <p class="lead">Mira el catálogo con precios en USD, busca lo que quieres y pide por WhatsApp en un toque: el pedido ya va escrito con el producto y su precio.</p>
+  <ul class="badges"><li>Todos los días 7 a. m.–9 p. m.</li><li>Hialeah, FL</li><li>Pedido por WhatsApp</li><li>Recogida en tienda (ejemplo)</li></ul>
 </header>
 <main>
-  <h2>☕ Cafés y desayunos</h2>
-  <div class="item"><div><div class="name">Café espresso</div><div class="desc">El de siempre, fuerte y recién hecho</div></div><div class="price">50 CUP</div></div>
-  <div class="item"><div><div class="name">Café con leche</div><div class="desc">Grande, con leche evaporada</div></div><div class="price">120 CUP</div></div>
-  <div class="item"><div><div class="name">Desayuno completo</div><div class="desc">Café con leche, tostadas, huevo y fruta</div></div><div class="price">450 CUP</div></div>
-  <div class="item"><div><div class="name">Tostadas con mantequilla</div><div class="desc">Pan de la casa, tostado al momento</div></div><div class="price">150 CUP</div></div>
-
-  <h2>🍕 Pizzas y panes</h2>
-  <div class="item"><div><div class="name">Pizza personal de queso</div><div class="desc">La clásica, masa fina</div></div><div class="price">350 CUP</div></div>
-  <div class="item"><div><div class="name">Pizza personal especial</div><div class="desc">Queso, jamón, cebolla y pimiento</div></div><div class="price">550 CUP</div></div>
-  <div class="item"><div><div class="name">Pan con bistec</div><div class="desc">Bistec de cerdo, cebolla y papas fritas</div></div><div class="price">600 CUP</div></div>
-  <div class="item"><div><div class="name">Hamburguesa de la casa</div><div class="desc">Carne, queso, ensalada y salsa especial</div></div><div class="price">700 CUP</div></div>
-
-  <h2>🥤 Refrescos y jugos</h2>
-  <div class="item"><div><div class="name">Jugo natural del día</div><div class="desc">Según la fruta de temporada</div></div><div class="price">150 CUP</div></div>
-  <div class="item"><div><div class="name">Refresco de lata</div><div class="desc">Bien frío</div></div><div class="price">250 CUP</div></div>
-  <div class="item"><div><div class="name">Malta</div></div><div class="price">300 CUP</div></div>
-  <div class="item"><div><div class="name">Agua mineral</div></div><div class="price">120 CUP</div></div>
-
-  <a class="cta" href="#">📲 Pedir por WhatsApp</a>
-  <p class="note">Toca el botón, haz tu pedido y te lo confirmamos al momento.<br>Precios en CUP. Aceptamos efectivo y transferencia.</p>
+  <div class="searchbox">
+    <label for="q">Buscar en el catálogo</label>
+    <input id="q" type="search" placeholder="Ej.: café, sándwich, batido…" autocomplete="off">
+    <p id="result-count" role="status" aria-live="polite"></p>
+  </div>
+    <section class="cat" aria-label="Cafés y desayunos">
+      <h2>Cafés y desayunos</h2>
+      <div class="grid">
+        <article class="product" data-search="café cubano espresso cubano, fuerte y recién hecho. 2 oz. cafés y desayunos">
+          <div class="thumb" aria-hidden="true"><span>CC</span></div>
+          <div class="p-body"><h3>Café cubano</h3><p>Espresso cubano, fuerte y recién hecho. 2 oz.</p>
+          <p class="price">$2.50 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Caf%C3%A9%20cubano%20%E2%80%94%20%242.50%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Café cubano por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="café con leche grande, con leche evaporada y pan para mojar. cafés y desayunos">
+          <div class="thumb" aria-hidden="true"><span>CL</span></div>
+          <div class="p-body"><h3>Café con leche</h3><p>Grande, con leche evaporada y pan para mojar.</p>
+          <p class="price">$4.50 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Caf%C3%A9%20con%20leche%20%E2%80%94%20%244.50%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Café con leche por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="tostada cubana pan cubano prensado con mantequilla. cafés y desayunos">
+          <div class="thumb" aria-hidden="true"><span>TC</span></div>
+          <div class="p-body"><h3>Tostada cubana</h3><p>Pan cubano prensado con mantequilla.</p>
+          <p class="price">$4.00 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Tostada%20cubana%20%E2%80%94%20%244.00%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Tostada cubana por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="desayuno completo café con leche, tostada, huevos al gusto y fruta. cafés y desayunos">
+          <div class="thumb" aria-hidden="true"><span>DC</span></div>
+          <div class="p-body"><h3>Desayuno completo</h3><p>Café con leche, tostada, huevos al gusto y fruta.</p>
+          <p class="price">$12.99 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Desayuno%20completo%20%E2%80%94%20%2412.99%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Desayuno completo por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="cat" aria-label="Sándwiches y platos">
+      <h2>Sándwiches y platos</h2>
+      <div class="grid">
+        <article class="product" data-search="sándwich cubano cerdo, jamón, queso suizo, pepinillos y mostaza, prensado. sándwiches y platos">
+          <div class="thumb" aria-hidden="true"><span>SC</span></div>
+          <div class="p-body"><h3>Sándwich cubano</h3><p>Cerdo, jamón, queso suizo, pepinillos y mostaza, prensado.</p>
+          <p class="price">$11.99 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20S%C3%A1ndwich%20cubano%20%E2%80%94%20%2411.99%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Sándwich cubano por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="pan con bistec bistec de cerdo, cebolla y papas fritas en pan cubano. sándwiches y platos">
+          <div class="thumb" aria-hidden="true"><span>PB</span></div>
+          <div class="p-body"><h3>Pan con bistec</h3><p>Bistec de cerdo, cebolla y papas fritas en pan cubano.</p>
+          <p class="price">$13.99 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Pan%20con%20bistec%20%E2%80%94%20%2413.99%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Pan con bistec por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="croquetas (4) de jamón, con salsa de la casa. sándwiches y platos">
+          <div class="thumb" aria-hidden="true"><span>CR</span></div>
+          <div class="p-body"><h3>Croquetas (4)</h3><p>De jamón, con salsa de la casa.</p>
+          <p class="price">$5.99 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Croquetas%20%284%29%20%E2%80%94%20%245.99%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Croquetas (4) por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="pastelito de guayaba hojaldre horneado del día. sándwiches y platos">
+          <div class="thumb" aria-hidden="true"><span>PG</span></div>
+          <div class="p-body"><h3>Pastelito de guayaba</h3><p>Hojaldre horneado del día.</p>
+          <p class="price">$2.75 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Pastelito%20de%20guayaba%20%E2%80%94%20%242.75%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Pastelito de guayaba por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="cat" aria-label="Jugos y refrescos">
+      <h2>Jugos y refrescos</h2>
+      <div class="grid">
+        <article class="product" data-search="jugo de naranja natural recién exprimido, 16 oz. jugos y refrescos">
+          <div class="thumb" aria-hidden="true"><span>JN</span></div>
+          <div class="p-body"><h3>Jugo de naranja natural</h3><p>Recién exprimido, 16 oz.</p>
+          <p class="price">$5.50 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Jugo%20de%20naranja%20natural%20%E2%80%94%20%245.50%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Jugo de naranja natural por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="batido de mamey con leche, 16 oz. jugos y refrescos">
+          <div class="thumb" aria-hidden="true"><span>BM</span></div>
+          <div class="p-body"><h3>Batido de mamey</h3><p>Con leche, 16 oz.</p>
+          <p class="price">$6.99 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Batido%20de%20mamey%20%E2%80%94%20%246.99%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Batido de mamey por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="refresco de lata bien frío, sabores según disponibilidad. jugos y refrescos">
+          <div class="thumb" aria-hidden="true"><span>RF</span></div>
+          <div class="p-body"><h3>Refresco de lata</h3><p>Bien frío, sabores según disponibilidad.</p>
+          <p class="price">$2.00 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Refresco%20de%20lata%20%E2%80%94%20%242.00%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Refresco de lata por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+        <article class="product" data-search="agua mineral botella 16 oz. jugos y refrescos">
+          <div class="thumb" aria-hidden="true"><span>AM</span></div>
+          <div class="p-body"><h3>Agua mineral</h3><p>Botella 16 oz.</p>
+          <p class="price">$1.50 <span>USD · demo</span></p>
+          <a class="btn btn-wa" href="https://wa.me/13055550123?text=Hola%2C%20quiero%20pedir%3A%20Agua%20mineral%20%E2%80%94%20%241.50%20%28precio%20demo%29.%20%C2%BFMe%20confirman%20disponibilidad%20y%20tiempo%20de%20recogida%3F" target="_blank" rel="noopener" aria-label="Pedir Agua mineral por WhatsApp">Pedir por WhatsApp</a></div>
+        </article>
+      </div>
+    </section>
+  <p id="no-results" hidden>No encontramos productos con esa búsqueda. Prueba con «café» o borra el texto para ver todo el catálogo.</p>
+  <section class="faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">Preguntas frecuentes</h2>
+        <details><summary>¿Cómo pido por WhatsApp?</summary><p>Toca «Pedir por WhatsApp» en el producto que quieres. Se abre WhatsApp con el pedido ya escrito, con nombre y precio; lo envías y el negocio te confirma disponibilidad y tiempo de recogida.</p></details>
+        <details><summary>¿Los precios son reales?</summary><p>No: es un catálogo demo. Los precios en USD son de ejemplo para mostrar el formato y se sustituyen por la lista real de tu negocio.</p></details>
+        <details><summary>¿Sirve para una tienda, no solo cafetería?</summary><p>Sí. La misma plantilla sirve para tiendas, panaderías, restaurantes o cualquier negocio que venda por WhatsApp: cambian los productos, las fotos y los precios.</p></details>
+  </section>
+  <section class="cta" aria-labelledby="h-cta">
+    <h2 id="h-cta">¿Quieres un catálogo así para tu negocio?</h2>
+    <p>Con tus productos, tus fotos, tus precios y tu WhatsApp, en un solo enlace para compartir. Mira la oferta en HaPpy Web.</p>
+    <a class="btn btn-wa" href="https://hiosvany83.github.io/happy-web/" target="_blank" rel="noopener">Ver HaPpy Web</a>
+  </section>
 </main>
-<footer>Catálogo digital de ejemplo · Los precios y productos son ficticios, solo para mostrar el formato.</footer>
+<footer>
+  <p>Plantilla demo de <a href="https://hiosvany83.github.io/happy-web/">HaPpy Web</a>. Los recuadros con iniciales marcan dónde va la foto real de cada producto; precios y teléfono (555) de ejemplo.</p>
+</footer>
+<script>
+// Buscador simple: filtra las tarjetas ya escritas en el HTML (sin JS se ve todo).
+(function () {
+  var input = document.getElementById('q');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.product'));
+  var cats = Array.prototype.slice.call(document.querySelectorAll('.cat'));
+  var count = document.getElementById('result-count');
+  var none = document.getElementById('no-results');
+  function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function filter() {
+    var q = norm(input.value.trim());
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = !q || norm(c.getAttribute('data-search')).indexOf(q) !== -1;
+      c.hidden = !ok; if (ok) shown++;
+    });
+    cats.forEach(function (s) {
+      s.hidden = !s.querySelector('.product:not([hidden])');
+    });
+    none.hidden = shown !== 0;
+    count.textContent = q ? shown + ' producto(s) para «' + input.value.trim() + '»' : '';
+  }
+  input.addEventListener('input', filter);
+})();
+</script>
 </body>
 </html>
